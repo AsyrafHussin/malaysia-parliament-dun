@@ -70,6 +70,10 @@ For the latest updates, see the [Changelog](CHANGELOG.md).
 
 - [Initial release with GE15 (PRU-15) 2022 data (2026-03-07)](CHANGELOG.md#2026-03-07)
 
+## NPM
+
+For those interested in installing this dataset via NPM, you can do so with our [malaysia-parliament-dun](https://github.com/AsyrafHussin/npm-malaysia-parliament-dun) package.
+
 ## Related
 
 Looking for Malaysia postcode data? Check out [malaysia-postcodes](https://github.com/AsyrafHussin/malaysia-postcodes) — a comprehensive list of Malaysia postcodes with city and state information, available in JSON format.
