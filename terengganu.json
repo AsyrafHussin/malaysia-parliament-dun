@@ -1,0 +1,181 @@
+{
+  "name": "Terengganu",
+  "parliament": [
+    {
+      "code": "P033",
+      "name": "Besut",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Kuala Besut"
+        },
+        {
+          "code": "N02",
+          "name": "Kota Putera"
+        },
+        {
+          "code": "N03",
+          "name": "Jertih"
+        },
+        {
+          "code": "N04",
+          "name": "Hulu Besut"
+        }
+      ]
+    },
+    {
+      "code": "P034",
+      "name": "Setiu",
+      "dun": [
+        {
+          "code": "N05",
+          "name": "Jabi"
+        },
+        {
+          "code": "N06",
+          "name": "Permaisuri"
+        },
+        {
+          "code": "N07",
+          "name": "Langkap"
+        },
+        {
+          "code": "N08",
+          "name": "Batu Rakit"
+        }
+      ]
+    },
+    {
+      "code": "P035",
+      "name": "Kuala Nerus",
+      "dun": [
+        {
+          "code": "N09",
+          "name": "Tepuh"
+        },
+        {
+          "code": "N10",
+          "name": "Buluh Gading"
+        },
+        {
+          "code": "N11",
+          "name": "Seberang Takir"
+        },
+        {
+          "code": "N12",
+          "name": "Bukit Tunggal"
+        }
+      ]
+    },
+    {
+      "code": "P036",
+      "name": "Kuala Terengganu",
+      "dun": [
+        {
+          "code": "N13",
+          "name": "Wakaf Mempelam"
+        },
+        {
+          "code": "N14",
+          "name": "Bandar"
+        },
+        {
+          "code": "N15",
+          "name": "Ladang"
+        },
+        {
+          "code": "N16",
+          "name": "Batu Buruk"
+        }
+      ]
+    },
+    {
+      "code": "P037",
+      "name": "Marang",
+      "dun": [
+        {
+          "code": "N17",
+          "name": "Alur Limbat"
+        },
+        {
+          "code": "N18",
+          "name": "Bukit Payung"
+        },
+        {
+          "code": "N19",
+          "name": "Ru Rendang"
+        },
+        {
+          "code": "N20",
+          "name": "Pengkalan Berangan"
+        }
+      ]
+    },
+    {
+      "code": "P038",
+      "name": "Hulu Terengganu",
+      "dun": [
+        {
+          "code": "N21",
+          "name": "Telemung"
+        },
+        {
+          "code": "N22",
+          "name": "Manir"
+        },
+        {
+          "code": "N23",
+          "name": "Kuala Berang"
+        },
+        {
+          "code": "N24",
+          "name": "Ajil"
+        }
+      ]
+    },
+    {
+      "code": "P039",
+      "name": "Dungun",
+      "dun": [
+        {
+          "code": "N25",
+          "name": "Bukit Besi"
+        },
+        {
+          "code": "N26",
+          "name": "Rantau Abang"
+        },
+        {
+          "code": "N27",
+          "name": "Sura"
+        },
+        {
+          "code": "N28",
+          "name": "Paka"
+        }
+      ]
+    },
+    {
+      "code": "P040",
+      "name": "Kemaman",
+      "dun": [
+        {
+          "code": "N29",
+          "name": "Kemasik"
+        },
+        {
+          "code": "N30",
+          "name": "Kijal"
+        },
+        {
+          "code": "N31",
+          "name": "Cukai"
+        },
+        {
+          "code": "N32",
+          "name": "Air Putih"
+        }
+      ]
+    }
+  ]
+}

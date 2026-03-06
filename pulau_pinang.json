@@ -1,0 +1,243 @@
+{
+  "name": "Pulau Pinang",
+  "parliament": [
+    {
+      "code": "P041",
+      "name": "Kepala Batas",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Penaga"
+        },
+        {
+          "code": "N02",
+          "name": "Bertam"
+        },
+        {
+          "code": "N03",
+          "name": "Pinang Tunggal"
+        }
+      ]
+    },
+    {
+      "code": "P042",
+      "name": "Tasek Gelugor",
+      "dun": [
+        {
+          "code": "N04",
+          "name": "Permatang Berangan"
+        },
+        {
+          "code": "N05",
+          "name": "Sungai Dua"
+        },
+        {
+          "code": "N06",
+          "name": "Telok Ayer Tawar"
+        }
+      ]
+    },
+    {
+      "code": "P043",
+      "name": "Bagan",
+      "dun": [
+        {
+          "code": "N07",
+          "name": "Sungai Puyu"
+        },
+        {
+          "code": "N08",
+          "name": "Bagan Jermal"
+        },
+        {
+          "code": "N09",
+          "name": "Bagan Dalam"
+        }
+      ]
+    },
+    {
+      "code": "P044",
+      "name": "Permatang Pauh",
+      "dun": [
+        {
+          "code": "N10",
+          "name": "Seberang Jaya"
+        },
+        {
+          "code": "N11",
+          "name": "Permatang Pasir"
+        },
+        {
+          "code": "N12",
+          "name": "Penanti"
+        }
+      ]
+    },
+    {
+      "code": "P045",
+      "name": "Bukit Mertajam",
+      "dun": [
+        {
+          "code": "N13",
+          "name": "Berapit"
+        },
+        {
+          "code": "N14",
+          "name": "Machang Bubuk"
+        },
+        {
+          "code": "N15",
+          "name": "Padang Lalang"
+        }
+      ]
+    },
+    {
+      "code": "P046",
+      "name": "Batu Kawan",
+      "dun": [
+        {
+          "code": "N16",
+          "name": "Perai"
+        },
+        {
+          "code": "N17",
+          "name": "Bukit Tengah"
+        },
+        {
+          "code": "N18",
+          "name": "Bukit Tambun"
+        }
+      ]
+    },
+    {
+      "code": "P047",
+      "name": "Nibong Tebal",
+      "dun": [
+        {
+          "code": "N19",
+          "name": "Jawi"
+        },
+        {
+          "code": "N20",
+          "name": "Sungai Bakap"
+        },
+        {
+          "code": "N21",
+          "name": "Sungai Acheh"
+        }
+      ]
+    },
+    {
+      "code": "P048",
+      "name": "Bukit Bendera",
+      "dun": [
+        {
+          "code": "N22",
+          "name": "Tanjong Bunga"
+        },
+        {
+          "code": "N23",
+          "name": "Air Putih"
+        },
+        {
+          "code": "N24",
+          "name": "Kebun Bunga"
+        },
+        {
+          "code": "N25",
+          "name": "Pulau Tikus"
+        }
+      ]
+    },
+    {
+      "code": "P049",
+      "name": "Tanjong",
+      "dun": [
+        {
+          "code": "N26",
+          "name": "Padang Kota"
+        },
+        {
+          "code": "N27",
+          "name": "Pengkalan Kota"
+        },
+        {
+          "code": "N28",
+          "name": "Komtar"
+        }
+      ]
+    },
+    {
+      "code": "P050",
+      "name": "Jelutong",
+      "dun": [
+        {
+          "code": "N29",
+          "name": "Datok Keramat"
+        },
+        {
+          "code": "N30",
+          "name": "Sungai Pinang"
+        },
+        {
+          "code": "N31",
+          "name": "Batu Lancang"
+        }
+      ]
+    },
+    {
+      "code": "P051",
+      "name": "Bukit Gelugor",
+      "dun": [
+        {
+          "code": "N32",
+          "name": "Seri Delima"
+        },
+        {
+          "code": "N33",
+          "name": "Air Itam"
+        },
+        {
+          "code": "N34",
+          "name": "Paya Terubong"
+        }
+      ]
+    },
+    {
+      "code": "P052",
+      "name": "Bayan Baru",
+      "dun": [
+        {
+          "code": "N35",
+          "name": "Batu Uban"
+        },
+        {
+          "code": "N36",
+          "name": "Pantai Jerejak"
+        },
+        {
+          "code": "N37",
+          "name": "Batu Maung"
+        }
+      ]
+    },
+    {
+      "code": "P053",
+      "name": "Balik Pulau",
+      "dun": [
+        {
+          "code": "N38",
+          "name": "Bayan Lepas"
+        },
+        {
+          "code": "N39",
+          "name": "Pulau Betong"
+        },
+        {
+          "code": "N40",
+          "name": "Telok Bahang"
+        }
+      ]
+    }
+  ]
+}

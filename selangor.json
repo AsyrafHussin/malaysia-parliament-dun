@@ -1,0 +1,361 @@
+{
+  "name": "Selangor",
+  "parliament": [
+    {
+      "code": "P092",
+      "name": "Sabak Bernam",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Sungai Air Tawar"
+        },
+        {
+          "code": "N02",
+          "name": "Sabak"
+        }
+      ]
+    },
+    {
+      "code": "P093",
+      "name": "Sungai Besar",
+      "dun": [
+        {
+          "code": "N03",
+          "name": "Sungai Panjang"
+        },
+        {
+          "code": "N04",
+          "name": "Sekinchan"
+        }
+      ]
+    },
+    {
+      "code": "P094",
+      "name": "Hulu Selangor",
+      "dun": [
+        {
+          "code": "N05",
+          "name": "Hulu Bernam"
+        },
+        {
+          "code": "N06",
+          "name": "Kuala Kubu Baharu"
+        },
+        {
+          "code": "N07",
+          "name": "Batang Kali"
+        }
+      ]
+    },
+    {
+      "code": "P095",
+      "name": "Tanjong Karang",
+      "dun": [
+        {
+          "code": "N08",
+          "name": "Sungai Burong"
+        },
+        {
+          "code": "N09",
+          "name": "Permatang"
+        }
+      ]
+    },
+    {
+      "code": "P096",
+      "name": "Kuala Selangor",
+      "dun": [
+        {
+          "code": "N10",
+          "name": "Bukit Melawati"
+        },
+        {
+          "code": "N11",
+          "name": "Ijok"
+        },
+        {
+          "code": "N12",
+          "name": "Jeram"
+        }
+      ]
+    },
+    {
+      "code": "P097",
+      "name": "Selayang",
+      "dun": [
+        {
+          "code": "N13",
+          "name": "Kuang"
+        },
+        {
+          "code": "N14",
+          "name": "Rawang"
+        },
+        {
+          "code": "N15",
+          "name": "Taman Templer"
+        }
+      ]
+    },
+    {
+      "code": "P098",
+      "name": "Gombak",
+      "dun": [
+        {
+          "code": "N16",
+          "name": "Sungai Tua"
+        },
+        {
+          "code": "N17",
+          "name": "Gombak Setia"
+        },
+        {
+          "code": "N18",
+          "name": "Hulu Kelang"
+        }
+      ]
+    },
+    {
+      "code": "P099",
+      "name": "Ampang",
+      "dun": [
+        {
+          "code": "N19",
+          "name": "Bukit Antarabangsa"
+        },
+        {
+          "code": "N20",
+          "name": "Lembah Jaya"
+        }
+      ]
+    },
+    {
+      "code": "P100",
+      "name": "Pandan",
+      "dun": [
+        {
+          "code": "N21",
+          "name": "Pandan Indah"
+        },
+        {
+          "code": "N22",
+          "name": "Teratai"
+        }
+      ]
+    },
+    {
+      "code": "P101",
+      "name": "Hulu Langat",
+      "dun": [
+        {
+          "code": "N23",
+          "name": "Dusun Tua"
+        },
+        {
+          "code": "N24",
+          "name": "Semenyih"
+        }
+      ]
+    },
+    {
+      "code": "P102",
+      "name": "Bangi",
+      "dun": [
+        {
+          "code": "N25",
+          "name": "Kajang"
+        },
+        {
+          "code": "N26",
+          "name": "Sungai Ramal"
+        },
+        {
+          "code": "N27",
+          "name": "Balakong"
+        }
+      ]
+    },
+    {
+      "code": "P103",
+      "name": "Puchong",
+      "dun": [
+        {
+          "code": "N28",
+          "name": "Seri Kembangan"
+        },
+        {
+          "code": "N29",
+          "name": "Seri Serdang"
+        }
+      ]
+    },
+    {
+      "code": "P104",
+      "name": "Subang",
+      "dun": [
+        {
+          "code": "N30",
+          "name": "Kinrara"
+        },
+        {
+          "code": "N31",
+          "name": "Subang Jaya"
+        }
+      ]
+    },
+    {
+      "code": "P105",
+      "name": "Petaling Jaya",
+      "dun": [
+        {
+          "code": "N32",
+          "name": "Seri Setia"
+        },
+        {
+          "code": "N33",
+          "name": "Taman Medan"
+        },
+        {
+          "code": "N34",
+          "name": "Bukit Gasing"
+        }
+      ]
+    },
+    {
+      "code": "P106",
+      "name": "Damansara",
+      "dun": [
+        {
+          "code": "N35",
+          "name": "Kampung Tunku"
+        },
+        {
+          "code": "N36",
+          "name": "Bandar Utama"
+        },
+        {
+          "code": "N37",
+          "name": "Bukit Lanjan"
+        }
+      ]
+    },
+    {
+      "code": "P107",
+      "name": "Sungai Buloh",
+      "dun": [
+        {
+          "code": "N38",
+          "name": "Paya Jaras"
+        },
+        {
+          "code": "N39",
+          "name": "Kota Damansara"
+        }
+      ]
+    },
+    {
+      "code": "P108",
+      "name": "Shah Alam",
+      "dun": [
+        {
+          "code": "N40",
+          "name": "Kota Anggerik"
+        },
+        {
+          "code": "N41",
+          "name": "Batu Tiga"
+        }
+      ]
+    },
+    {
+      "code": "P109",
+      "name": "Kapar",
+      "dun": [
+        {
+          "code": "N42",
+          "name": "Meru"
+        },
+        {
+          "code": "N43",
+          "name": "Sementa"
+        },
+        {
+          "code": "N44",
+          "name": "Selat Klang"
+        }
+      ]
+    },
+    {
+      "code": "P110",
+      "name": "Klang",
+      "dun": [
+        {
+          "code": "N45",
+          "name": "Bandar Baru Klang"
+        },
+        {
+          "code": "N46",
+          "name": "Pelabuhan Klang"
+        },
+        {
+          "code": "N47",
+          "name": "Pandamaran"
+        }
+      ]
+    },
+    {
+      "code": "P111",
+      "name": "Kota Raja",
+      "dun": [
+        {
+          "code": "N48",
+          "name": "Sentosa"
+        },
+        {
+          "code": "N49",
+          "name": "Sungai Kandis"
+        },
+        {
+          "code": "N50",
+          "name": "Kota Kemuning"
+        }
+      ]
+    },
+    {
+      "code": "P112",
+      "name": "Kuala Langat",
+      "dun": [
+        {
+          "code": "N51",
+          "name": "Sijangkang"
+        },
+        {
+          "code": "N52",
+          "name": "Banting"
+        },
+        {
+          "code": "N53",
+          "name": "Morib"
+        }
+      ]
+    },
+    {
+      "code": "P113",
+      "name": "Sepang",
+      "dun": [
+        {
+          "code": "N54",
+          "name": "Tanjong Sepat"
+        },
+        {
+          "code": "N55",
+          "name": "Dengkil"
+        },
+        {
+          "code": "N56",
+          "name": "Sungai Pelek"
+        }
+      ]
+    }
+  ]
+}

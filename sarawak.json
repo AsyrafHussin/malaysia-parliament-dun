@@ -1,0 +1,519 @@
+{
+  "name": "Sarawak",
+  "parliament": [
+    {
+      "code": "P192",
+      "name": "Mas Gading",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Opar"
+        },
+        {
+          "code": "N02",
+          "name": "Tasik Biru"
+        }
+      ]
+    },
+    {
+      "code": "P193",
+      "name": "Santubong",
+      "dun": [
+        {
+          "code": "N03",
+          "name": "Tanjong Datu"
+        },
+        {
+          "code": "N04",
+          "name": "Pantai Damai"
+        },
+        {
+          "code": "N05",
+          "name": "Demak Laut"
+        }
+      ]
+    },
+    {
+      "code": "P194",
+      "name": "Petra Jaya",
+      "dun": [
+        {
+          "code": "N06",
+          "name": "Tupong"
+        },
+        {
+          "code": "N07",
+          "name": "Samariang"
+        },
+        {
+          "code": "N08",
+          "name": "Satok"
+        }
+      ]
+    },
+    {
+      "code": "P195",
+      "name": "Bandar Kuching",
+      "dun": [
+        {
+          "code": "N09",
+          "name": "Padungan"
+        },
+        {
+          "code": "N10",
+          "name": "Pending"
+        },
+        {
+          "code": "N11",
+          "name": "Batu Lintang"
+        }
+      ]
+    },
+    {
+      "code": "P196",
+      "name": "Stampin",
+      "dun": [
+        {
+          "code": "N12",
+          "name": "Kota Sentosa"
+        },
+        {
+          "code": "N13",
+          "name": "Batu Kitang"
+        },
+        {
+          "code": "N14",
+          "name": "Batu Kawah"
+        }
+      ]
+    },
+    {
+      "code": "P197",
+      "name": "Kota Samarahan",
+      "dun": [
+        {
+          "code": "N15",
+          "name": "Asajaya"
+        },
+        {
+          "code": "N16",
+          "name": "Muara Tuang"
+        },
+        {
+          "code": "N17",
+          "name": "Stakan"
+        }
+      ]
+    },
+    {
+      "code": "P198",
+      "name": "Puncak Borneo",
+      "dun": [
+        {
+          "code": "N18",
+          "name": "Serembu"
+        },
+        {
+          "code": "N19",
+          "name": "Mambong"
+        },
+        {
+          "code": "N20",
+          "name": "Tarat"
+        }
+      ]
+    },
+    {
+      "code": "P199",
+      "name": "Serian",
+      "dun": [
+        {
+          "code": "N21",
+          "name": "Tebedu"
+        },
+        {
+          "code": "N22",
+          "name": "Kedup"
+        },
+        {
+          "code": "N23",
+          "name": "Bukit Semuja"
+        }
+      ]
+    },
+    {
+      "code": "P200",
+      "name": "Batang Sadong",
+      "dun": [
+        {
+          "code": "N24",
+          "name": "Sadong Jaya"
+        },
+        {
+          "code": "N25",
+          "name": "Simunjan"
+        },
+        {
+          "code": "N26",
+          "name": "Gedong"
+        }
+      ]
+    },
+    {
+      "code": "P201",
+      "name": "Batang Lupar",
+      "dun": [
+        {
+          "code": "N27",
+          "name": "Sebuyau"
+        },
+        {
+          "code": "N28",
+          "name": "Lingga"
+        },
+        {
+          "code": "N29",
+          "name": "Beting Maro"
+        }
+      ]
+    },
+    {
+      "code": "P202",
+      "name": "Sri Aman",
+      "dun": [
+        {
+          "code": "N30",
+          "name": "Balai Ringin"
+        },
+        {
+          "code": "N31",
+          "name": "Bukit Begunan"
+        },
+        {
+          "code": "N32",
+          "name": "Simanggang"
+        }
+      ]
+    },
+    {
+      "code": "P203",
+      "name": "Lubok Antu",
+      "dun": [
+        {
+          "code": "N33",
+          "name": "Engkilili"
+        },
+        {
+          "code": "N34",
+          "name": "Batang Ai"
+        }
+      ]
+    },
+    {
+      "code": "P204",
+      "name": "Betong",
+      "dun": [
+        {
+          "code": "N35",
+          "name": "Saribas"
+        },
+        {
+          "code": "N36",
+          "name": "Layar"
+        },
+        {
+          "code": "N37",
+          "name": "Bukit Saban"
+        }
+      ]
+    },
+    {
+      "code": "P205",
+      "name": "Saratok",
+      "dun": [
+        {
+          "code": "N38",
+          "name": "Kalaka"
+        },
+        {
+          "code": "N39",
+          "name": "Krian"
+        },
+        {
+          "code": "N40",
+          "name": "Kabong"
+        }
+      ]
+    },
+    {
+      "code": "P206",
+      "name": "Tanjong Manis",
+      "dun": [
+        {
+          "code": "N41",
+          "name": "Kuala Rajang"
+        },
+        {
+          "code": "N42",
+          "name": "Semop"
+        }
+      ]
+    },
+    {
+      "code": "P207",
+      "name": "Igan",
+      "dun": [
+        {
+          "code": "N43",
+          "name": "Daro"
+        },
+        {
+          "code": "N44",
+          "name": "Jemoreng"
+        }
+      ]
+    },
+    {
+      "code": "P208",
+      "name": "Sarikei",
+      "dun": [
+        {
+          "code": "N45",
+          "name": "Repok"
+        },
+        {
+          "code": "N46",
+          "name": "Meradong"
+        }
+      ]
+    },
+    {
+      "code": "P209",
+      "name": "Julau",
+      "dun": [
+        {
+          "code": "N47",
+          "name": "Pakan"
+        },
+        {
+          "code": "N48",
+          "name": "Meluan"
+        }
+      ]
+    },
+    {
+      "code": "P210",
+      "name": "Kanowit",
+      "dun": [
+        {
+          "code": "N49",
+          "name": "Ngemah"
+        },
+        {
+          "code": "N50",
+          "name": "Machan"
+        }
+      ]
+    },
+    {
+      "code": "P211",
+      "name": "Lanang",
+      "dun": [
+        {
+          "code": "N51",
+          "name": "Bukit Assek"
+        },
+        {
+          "code": "N52",
+          "name": "Dudong"
+        }
+      ]
+    },
+    {
+      "code": "P212",
+      "name": "Sibu",
+      "dun": [
+        {
+          "code": "N53",
+          "name": "Bawang Assan"
+        },
+        {
+          "code": "N54",
+          "name": "Pelawan"
+        },
+        {
+          "code": "N55",
+          "name": "Nangka"
+        }
+      ]
+    },
+    {
+      "code": "P213",
+      "name": "Mukah",
+      "dun": [
+        {
+          "code": "N56",
+          "name": "Dalat"
+        },
+        {
+          "code": "N57",
+          "name": "Tellian"
+        },
+        {
+          "code": "N58",
+          "name": "Balingian"
+        }
+      ]
+    },
+    {
+      "code": "P214",
+      "name": "Selangau",
+      "dun": [
+        {
+          "code": "N59",
+          "name": "Tamin"
+        },
+        {
+          "code": "N60",
+          "name": "Kakus"
+        }
+      ]
+    },
+    {
+      "code": "P215",
+      "name": "Kapit",
+      "dun": [
+        {
+          "code": "N61",
+          "name": "Pelagus"
+        },
+        {
+          "code": "N62",
+          "name": "Katibas"
+        },
+        {
+          "code": "N63",
+          "name": "Bukit Goram"
+        }
+      ]
+    },
+    {
+      "code": "P216",
+      "name": "Hulu Rajang",
+      "dun": [
+        {
+          "code": "N64",
+          "name": "Baleh"
+        },
+        {
+          "code": "N65",
+          "name": "Belaga"
+        },
+        {
+          "code": "N66",
+          "name": "Murum"
+        }
+      ]
+    },
+    {
+      "code": "P217",
+      "name": "Bintulu",
+      "dun": [
+        {
+          "code": "N67",
+          "name": "Jepak"
+        },
+        {
+          "code": "N68",
+          "name": "Tanjong Batu"
+        },
+        {
+          "code": "N69",
+          "name": "Kemena"
+        },
+        {
+          "code": "N70",
+          "name": "Samalaju"
+        }
+      ]
+    },
+    {
+      "code": "P218",
+      "name": "Sibuti",
+      "dun": [
+        {
+          "code": "N71",
+          "name": "Bekenu"
+        },
+        {
+          "code": "N72",
+          "name": "Lambir"
+        }
+      ]
+    },
+    {
+      "code": "P219",
+      "name": "Miri",
+      "dun": [
+        {
+          "code": "N73",
+          "name": "Piasau"
+        },
+        {
+          "code": "N74",
+          "name": "Pujut"
+        },
+        {
+          "code": "N75",
+          "name": "Senadin"
+        }
+      ]
+    },
+    {
+      "code": "P220",
+      "name": "Baram",
+      "dun": [
+        {
+          "code": "N76",
+          "name": "Marudi"
+        },
+        {
+          "code": "N77",
+          "name": "Telang Usan"
+        },
+        {
+          "code": "N78",
+          "name": "Mulu"
+        }
+      ]
+    },
+    {
+      "code": "P221",
+      "name": "Limbang",
+      "dun": [
+        {
+          "code": "N79",
+          "name": "Bukit Kota"
+        },
+        {
+          "code": "N80",
+          "name": "Batu Danau"
+        }
+      ]
+    },
+    {
+      "code": "P222",
+      "name": "Lawas",
+      "dun": [
+        {
+          "code": "N81",
+          "name": "Ba'kelalan"
+        },
+        {
+          "code": "N82",
+          "name": "Bukit Sari"
+        }
+      ]
+    }
+  ]
+}

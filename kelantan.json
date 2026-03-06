@@ -1,0 +1,269 @@
+{
+  "name": "Kelantan",
+  "parliament": [
+    {
+      "code": "P019",
+      "name": "Tumpat",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Pengkalan Kubor"
+        },
+        {
+          "code": "N02",
+          "name": "Kelaboran"
+        },
+        {
+          "code": "N03",
+          "name": "Pasir Pekan"
+        },
+        {
+          "code": "N04",
+          "name": "Wakaf Bharu"
+        }
+      ]
+    },
+    {
+      "code": "P020",
+      "name": "Pengkalan Chepa",
+      "dun": [
+        {
+          "code": "N05",
+          "name": "Kijang"
+        },
+        {
+          "code": "N06",
+          "name": "Chempaka"
+        },
+        {
+          "code": "N07",
+          "name": "Panchor"
+        }
+      ]
+    },
+    {
+      "code": "P021",
+      "name": "Kota Bharu",
+      "dun": [
+        {
+          "code": "N08",
+          "name": "Tanjong Mas"
+        },
+        {
+          "code": "N09",
+          "name": "Kota Lama"
+        },
+        {
+          "code": "N10",
+          "name": "Bunut Payong"
+        }
+      ]
+    },
+    {
+      "code": "P022",
+      "name": "Pasir Mas",
+      "dun": [
+        {
+          "code": "N11",
+          "name": "Tendong"
+        },
+        {
+          "code": "N12",
+          "name": "Pengkalan Pasir"
+        },
+        {
+          "code": "N13",
+          "name": "Meranti"
+        }
+      ]
+    },
+    {
+      "code": "P023",
+      "name": "Rantau Panjang",
+      "dun": [
+        {
+          "code": "N14",
+          "name": "Chetok"
+        },
+        {
+          "code": "N15",
+          "name": "Gual Periok"
+        },
+        {
+          "code": "N16",
+          "name": "Apam Putra"
+        }
+      ]
+    },
+    {
+      "code": "P024",
+      "name": "Kubang Kerian",
+      "dun": [
+        {
+          "code": "N17",
+          "name": "Salor"
+        },
+        {
+          "code": "N18",
+          "name": "Pasir Tumboh"
+        },
+        {
+          "code": "N19",
+          "name": "Demit"
+        }
+      ]
+    },
+    {
+      "code": "P025",
+      "name": "Bachok",
+      "dun": [
+        {
+          "code": "N20",
+          "name": "Tawang"
+        },
+        {
+          "code": "N21",
+          "name": "Pantai Irama"
+        },
+        {
+          "code": "N22",
+          "name": "Jelawat"
+        }
+      ]
+    },
+    {
+      "code": "P026",
+      "name": "Ketereh",
+      "dun": [
+        {
+          "code": "N23",
+          "name": "Melor"
+        },
+        {
+          "code": "N24",
+          "name": "Kadok"
+        },
+        {
+          "code": "N25",
+          "name": "Kok Lanas"
+        }
+      ]
+    },
+    {
+      "code": "P027",
+      "name": "Tanah Merah",
+      "dun": [
+        {
+          "code": "N26",
+          "name": "Bukit Panau"
+        },
+        {
+          "code": "N27",
+          "name": "Gual Ipoh"
+        },
+        {
+          "code": "N28",
+          "name": "Kemahang"
+        }
+      ]
+    },
+    {
+      "code": "P028",
+      "name": "Pasir Puteh",
+      "dun": [
+        {
+          "code": "N29",
+          "name": "Selising"
+        },
+        {
+          "code": "N30",
+          "name": "Limbongan"
+        },
+        {
+          "code": "N31",
+          "name": "Semerak"
+        },
+        {
+          "code": "N32",
+          "name": "Gaal"
+        }
+      ]
+    },
+    {
+      "code": "P029",
+      "name": "Machang",
+      "dun": [
+        {
+          "code": "N33",
+          "name": "Pulai Chondong"
+        },
+        {
+          "code": "N34",
+          "name": "Temangan"
+        },
+        {
+          "code": "N35",
+          "name": "Kemuning"
+        }
+      ]
+    },
+    {
+      "code": "P030",
+      "name": "Jeli",
+      "dun": [
+        {
+          "code": "N36",
+          "name": "Bukit Bunga"
+        },
+        {
+          "code": "N37",
+          "name": "Air Lanas"
+        },
+        {
+          "code": "N38",
+          "name": "Kuala Balah"
+        }
+      ]
+    },
+    {
+      "code": "P031",
+      "name": "Kuala Krai",
+      "dun": [
+        {
+          "code": "N39",
+          "name": "Mengkebang"
+        },
+        {
+          "code": "N40",
+          "name": "Guchil"
+        },
+        {
+          "code": "N41",
+          "name": "Manek Urai"
+        },
+        {
+          "code": "N42",
+          "name": "Dabong"
+        }
+      ]
+    },
+    {
+      "code": "P032",
+      "name": "Gua Musang",
+      "dun": [
+        {
+          "code": "N43",
+          "name": "Nenggiri"
+        },
+        {
+          "code": "N44",
+          "name": "Paloh"
+        },
+        {
+          "code": "N45",
+          "name": "Galas"
+        }
+      ]
+    }
+  ]
+}

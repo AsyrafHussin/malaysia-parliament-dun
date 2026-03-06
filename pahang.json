@@ -1,0 +1,257 @@
+{
+  "name": "Pahang",
+  "parliament": [
+    {
+      "code": "P078",
+      "name": "Cameron Highlands",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Tanah Rata"
+        },
+        {
+          "code": "N02",
+          "name": "Jelai"
+        }
+      ]
+    },
+    {
+      "code": "P079",
+      "name": "Lipis",
+      "dun": [
+        {
+          "code": "N03",
+          "name": "Padang Tengku"
+        },
+        {
+          "code": "N04",
+          "name": "Cheka"
+        },
+        {
+          "code": "N05",
+          "name": "Benta"
+        }
+      ]
+    },
+    {
+      "code": "P080",
+      "name": "Raub",
+      "dun": [
+        {
+          "code": "N06",
+          "name": "Batu Talam"
+        },
+        {
+          "code": "N07",
+          "name": "Tras"
+        },
+        {
+          "code": "N08",
+          "name": "Dong"
+        }
+      ]
+    },
+    {
+      "code": "P081",
+      "name": "Jerantut",
+      "dun": [
+        {
+          "code": "N09",
+          "name": "Tahan"
+        },
+        {
+          "code": "N10",
+          "name": "Damak"
+        },
+        {
+          "code": "N11",
+          "name": "Pulau Tawar"
+        }
+      ]
+    },
+    {
+      "code": "P082",
+      "name": "Indera Mahkota",
+      "dun": [
+        {
+          "code": "N12",
+          "name": "Beserah"
+        },
+        {
+          "code": "N13",
+          "name": "Semambu"
+        }
+      ]
+    },
+    {
+      "code": "P083",
+      "name": "Kuantan",
+      "dun": [
+        {
+          "code": "N14",
+          "name": "Teruntum"
+        },
+        {
+          "code": "N15",
+          "name": "Tanjung Lumpur"
+        },
+        {
+          "code": "N16",
+          "name": "Inderapura"
+        }
+      ]
+    },
+    {
+      "code": "P084",
+      "name": "Paya Besar",
+      "dun": [
+        {
+          "code": "N17",
+          "name": "Sungai Lembing"
+        },
+        {
+          "code": "N18",
+          "name": "Lepar"
+        },
+        {
+          "code": "N19",
+          "name": "Panching"
+        }
+      ]
+    },
+    {
+      "code": "P085",
+      "name": "Pekan",
+      "dun": [
+        {
+          "code": "N20",
+          "name": "Pulau Manis"
+        },
+        {
+          "code": "N21",
+          "name": "Peramu Jaya"
+        },
+        {
+          "code": "N22",
+          "name": "Bebar"
+        },
+        {
+          "code": "N23",
+          "name": "Chini"
+        }
+      ]
+    },
+    {
+      "code": "P086",
+      "name": "Maran",
+      "dun": [
+        {
+          "code": "N24",
+          "name": "Luit"
+        },
+        {
+          "code": "N25",
+          "name": "Kuala Sentul"
+        },
+        {
+          "code": "N26",
+          "name": "Chenor"
+        }
+      ]
+    },
+    {
+      "code": "P087",
+      "name": "Kuala Krau",
+      "dun": [
+        {
+          "code": "N27",
+          "name": "Jenderak"
+        },
+        {
+          "code": "N28",
+          "name": "Kerdau"
+        },
+        {
+          "code": "N29",
+          "name": "Jengka"
+        }
+      ]
+    },
+    {
+      "code": "P088",
+      "name": "Temerloh",
+      "dun": [
+        {
+          "code": "N30",
+          "name": "Mentakab"
+        },
+        {
+          "code": "N31",
+          "name": "Lanchang"
+        },
+        {
+          "code": "N32",
+          "name": "Kuala Semantan"
+        }
+      ]
+    },
+    {
+      "code": "P089",
+      "name": "Bentong",
+      "dun": [
+        {
+          "code": "N33",
+          "name": "Bilut"
+        },
+        {
+          "code": "N34",
+          "name": "Ketari"
+        },
+        {
+          "code": "N35",
+          "name": "Sabai"
+        },
+        {
+          "code": "N36",
+          "name": "Pelangai"
+        }
+      ]
+    },
+    {
+      "code": "P090",
+      "name": "Bera",
+      "dun": [
+        {
+          "code": "N37",
+          "name": "Guai"
+        },
+        {
+          "code": "N38",
+          "name": "Triang"
+        },
+        {
+          "code": "N39",
+          "name": "Kemayan"
+        }
+      ]
+    },
+    {
+      "code": "P091",
+      "name": "Rompin",
+      "dun": [
+        {
+          "code": "N40",
+          "name": "Bukit Ibam"
+        },
+        {
+          "code": "N41",
+          "name": "Muadzam Shah"
+        },
+        {
+          "code": "N42",
+          "name": "Tioman"
+        }
+      ]
+    }
+  ]
+}

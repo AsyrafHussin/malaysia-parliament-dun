@@ -1,0 +1,385 @@
+{
+  "name": "Johor",
+  "parliament": [
+    {
+      "code": "P140",
+      "name": "Segamat",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Buloh Kasap"
+        },
+        {
+          "code": "N02",
+          "name": "Jementah"
+        }
+      ]
+    },
+    {
+      "code": "P141",
+      "name": "Sekijang",
+      "dun": [
+        {
+          "code": "N03",
+          "name": "Pemanis"
+        },
+        {
+          "code": "N04",
+          "name": "Kemelah"
+        }
+      ]
+    },
+    {
+      "code": "P142",
+      "name": "Labis",
+      "dun": [
+        {
+          "code": "N05",
+          "name": "Tenang"
+        },
+        {
+          "code": "N06",
+          "name": "Bekok"
+        }
+      ]
+    },
+    {
+      "code": "P143",
+      "name": "Pagoh",
+      "dun": [
+        {
+          "code": "N07",
+          "name": "Bukit Kepong"
+        },
+        {
+          "code": "N08",
+          "name": "Bukit Pasir"
+        }
+      ]
+    },
+    {
+      "code": "P144",
+      "name": "Ledang",
+      "dun": [
+        {
+          "code": "N09",
+          "name": "Gambir"
+        },
+        {
+          "code": "N10",
+          "name": "Tangkak"
+        },
+        {
+          "code": "N11",
+          "name": "Serom"
+        }
+      ]
+    },
+    {
+      "code": "P145",
+      "name": "Bakri",
+      "dun": [
+        {
+          "code": "N12",
+          "name": "Bentayan"
+        },
+        {
+          "code": "N13",
+          "name": "Simpang Jeram"
+        },
+        {
+          "code": "N14",
+          "name": "Bukit Naning"
+        }
+      ]
+    },
+    {
+      "code": "P146",
+      "name": "Muar",
+      "dun": [
+        {
+          "code": "N15",
+          "name": "Maharani"
+        },
+        {
+          "code": "N16",
+          "name": "Sungai Balang"
+        }
+      ]
+    },
+    {
+      "code": "P147",
+      "name": "Parit Sulong",
+      "dun": [
+        {
+          "code": "N17",
+          "name": "Semerah"
+        },
+        {
+          "code": "N18",
+          "name": "Sri Medan"
+        }
+      ]
+    },
+    {
+      "code": "P148",
+      "name": "Ayer Hitam",
+      "dun": [
+        {
+          "code": "N19",
+          "name": "Yong Peng"
+        },
+        {
+          "code": "N20",
+          "name": "Semarang"
+        }
+      ]
+    },
+    {
+      "code": "P149",
+      "name": "Sri Gading",
+      "dun": [
+        {
+          "code": "N21",
+          "name": "Parit Yaani"
+        },
+        {
+          "code": "N22",
+          "name": "Parit Raja"
+        }
+      ]
+    },
+    {
+      "code": "P150",
+      "name": "Batu Pahat",
+      "dun": [
+        {
+          "code": "N23",
+          "name": "Penggaram"
+        },
+        {
+          "code": "N24",
+          "name": "Senggarang"
+        },
+        {
+          "code": "N25",
+          "name": "Rengit"
+        }
+      ]
+    },
+    {
+      "code": "P151",
+      "name": "Simpang Renggam",
+      "dun": [
+        {
+          "code": "N26",
+          "name": "Machap"
+        },
+        {
+          "code": "N27",
+          "name": "Layang-Layang"
+        }
+      ]
+    },
+    {
+      "code": "P152",
+      "name": "Kluang",
+      "dun": [
+        {
+          "code": "N28",
+          "name": "Mengkibol"
+        },
+        {
+          "code": "N29",
+          "name": "Mahkota"
+        }
+      ]
+    },
+    {
+      "code": "P153",
+      "name": "Sembrong",
+      "dun": [
+        {
+          "code": "N30",
+          "name": "Paloh"
+        },
+        {
+          "code": "N31",
+          "name": "Kahang"
+        }
+      ]
+    },
+    {
+      "code": "P154",
+      "name": "Mersing",
+      "dun": [
+        {
+          "code": "N32",
+          "name": "Endau"
+        },
+        {
+          "code": "N33",
+          "name": "Tenggaroh"
+        }
+      ]
+    },
+    {
+      "code": "P155",
+      "name": "Tenggara",
+      "dun": [
+        {
+          "code": "N34",
+          "name": "Panti"
+        },
+        {
+          "code": "N35",
+          "name": "Pasir Raja"
+        }
+      ]
+    },
+    {
+      "code": "P156",
+      "name": "Kota Tinggi",
+      "dun": [
+        {
+          "code": "N36",
+          "name": "Sedili"
+        },
+        {
+          "code": "N37",
+          "name": "Johor Lama"
+        }
+      ]
+    },
+    {
+      "code": "P157",
+      "name": "Pengerang",
+      "dun": [
+        {
+          "code": "N38",
+          "name": "Penawar"
+        },
+        {
+          "code": "N39",
+          "name": "Tanjung Surat"
+        }
+      ]
+    },
+    {
+      "code": "P158",
+      "name": "Tebrau",
+      "dun": [
+        {
+          "code": "N40",
+          "name": "Tiram"
+        },
+        {
+          "code": "N41",
+          "name": "Puteri Wangsa"
+        }
+      ]
+    },
+    {
+      "code": "P159",
+      "name": "Pasir Gudang",
+      "dun": [
+        {
+          "code": "N42",
+          "name": "Johor Jaya"
+        },
+        {
+          "code": "N43",
+          "name": "Permas"
+        }
+      ]
+    },
+    {
+      "code": "P160",
+      "name": "Johor Bahru",
+      "dun": [
+        {
+          "code": "N44",
+          "name": "Larkin"
+        },
+        {
+          "code": "N45",
+          "name": "Stulang"
+        }
+      ]
+    },
+    {
+      "code": "P161",
+      "name": "Pulai",
+      "dun": [
+        {
+          "code": "N46",
+          "name": "Perling"
+        },
+        {
+          "code": "N47",
+          "name": "Kempas"
+        }
+      ]
+    },
+    {
+      "code": "P162",
+      "name": "Iskandar Puteri",
+      "dun": [
+        {
+          "code": "N48",
+          "name": "Skudai"
+        },
+        {
+          "code": "N49",
+          "name": "Kota Iskandar"
+        }
+      ]
+    },
+    {
+      "code": "P163",
+      "name": "Kulai",
+      "dun": [
+        {
+          "code": "N50",
+          "name": "Bukit Permai"
+        },
+        {
+          "code": "N51",
+          "name": "Bukit Batu"
+        },
+        {
+          "code": "N52",
+          "name": "Senai"
+        }
+      ]
+    },
+    {
+      "code": "P164",
+      "name": "Pontian",
+      "dun": [
+        {
+          "code": "N53",
+          "name": "Benut"
+        },
+        {
+          "code": "N54",
+          "name": "Pulai Sebatang"
+        }
+      ]
+    },
+    {
+      "code": "P165",
+      "name": "Tanjung Piai",
+      "dun": [
+        {
+          "code": "N55",
+          "name": "Pekan Nanas"
+        },
+        {
+          "code": "N56",
+          "name": "Kukup"
+        }
+      ]
+    }
+  ]
+}

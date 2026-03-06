@@ -1,0 +1,197 @@
+{
+  "name": "Negeri Sembilan",
+  "parliament": [
+    {
+      "code": "P126",
+      "name": "Jelebu",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Chennah"
+        },
+        {
+          "code": "N02",
+          "name": "Pertang"
+        },
+        {
+          "code": "N03",
+          "name": "Sungai Lui"
+        },
+        {
+          "code": "N04",
+          "name": "Klawang"
+        }
+      ]
+    },
+    {
+      "code": "P127",
+      "name": "Jempol",
+      "dun": [
+        {
+          "code": "N05",
+          "name": "Serting"
+        },
+        {
+          "code": "N06",
+          "name": "Palong"
+        },
+        {
+          "code": "N07",
+          "name": "Jeram Padang"
+        },
+        {
+          "code": "N08",
+          "name": "Bahau"
+        }
+      ]
+    },
+    {
+      "code": "P128",
+      "name": "Seremban",
+      "dun": [
+        {
+          "code": "N09",
+          "name": "Lenggeng"
+        },
+        {
+          "code": "N10",
+          "name": "Nilai"
+        },
+        {
+          "code": "N11",
+          "name": "Lobak"
+        },
+        {
+          "code": "N12",
+          "name": "Temiang"
+        },
+        {
+          "code": "N13",
+          "name": "Sikamat"
+        },
+        {
+          "code": "N14",
+          "name": "Ampangan"
+        }
+      ]
+    },
+    {
+      "code": "P129",
+      "name": "Kuala Pilah",
+      "dun": [
+        {
+          "code": "N15",
+          "name": "Juasseh"
+        },
+        {
+          "code": "N16",
+          "name": "Seri Menanti"
+        },
+        {
+          "code": "N17",
+          "name": "Senaling"
+        },
+        {
+          "code": "N18",
+          "name": "Pilah"
+        },
+        {
+          "code": "N19",
+          "name": "Johol"
+        }
+      ]
+    },
+    {
+      "code": "P130",
+      "name": "Rasah",
+      "dun": [
+        {
+          "code": "N20",
+          "name": "Labu"
+        },
+        {
+          "code": "N21",
+          "name": "Bukit Kepayang"
+        },
+        {
+          "code": "N22",
+          "name": "Rahang"
+        },
+        {
+          "code": "N23",
+          "name": "Mambau"
+        },
+        {
+          "code": "N24",
+          "name": "Seremban Jaya"
+        }
+      ]
+    },
+    {
+      "code": "P131",
+      "name": "Rembau",
+      "dun": [
+        {
+          "code": "N25",
+          "name": "Paroi"
+        },
+        {
+          "code": "N26",
+          "name": "Chembong"
+        },
+        {
+          "code": "N27",
+          "name": "Rantau"
+        },
+        {
+          "code": "N28",
+          "name": "Kota"
+        }
+      ]
+    },
+    {
+      "code": "P132",
+      "name": "Port Dickson",
+      "dun": [
+        {
+          "code": "N29",
+          "name": "Chuah"
+        },
+        {
+          "code": "N30",
+          "name": "Lukut"
+        },
+        {
+          "code": "N31",
+          "name": "Bagan Pinang"
+        },
+        {
+          "code": "N32",
+          "name": "Linggi"
+        },
+        {
+          "code": "N33",
+          "name": "Sri Tanjung"
+        }
+      ]
+    },
+    {
+      "code": "P133",
+      "name": "Tampin",
+      "dun": [
+        {
+          "code": "N34",
+          "name": "Gemas"
+        },
+        {
+          "code": "N35",
+          "name": "Gemencheh"
+        },
+        {
+          "code": "N36",
+          "name": "Repah"
+        }
+      ]
+    }
+  ]
+}

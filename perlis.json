@@ -1,0 +1,83 @@
+{
+  "name": "Perlis",
+  "parliament": [
+    {
+      "code": "P001",
+      "name": "Padang Besar",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Titi Tinggi"
+        },
+        {
+          "code": "N02",
+          "name": "Beseri"
+        },
+        {
+          "code": "N03",
+          "name": "Chuping"
+        },
+        {
+          "code": "N04",
+          "name": "Mata Ayer"
+        },
+        {
+          "code": "N05",
+          "name": "Santan"
+        }
+      ]
+    },
+    {
+      "code": "P002",
+      "name": "Kangar",
+      "dun": [
+        {
+          "code": "N06",
+          "name": "Bintong"
+        },
+        {
+          "code": "N07",
+          "name": "Sena"
+        },
+        {
+          "code": "N08",
+          "name": "Indera Kayangan"
+        },
+        {
+          "code": "N09",
+          "name": "Kuala Perlis"
+        },
+        {
+          "code": "N10",
+          "name": "Kayang"
+        }
+      ]
+    },
+    {
+      "code": "P003",
+      "name": "Arau",
+      "dun": [
+        {
+          "code": "N11",
+          "name": "Pauh"
+        },
+        {
+          "code": "N12",
+          "name": "Tambun Tulang"
+        },
+        {
+          "code": "N13",
+          "name": "Guar Sanji"
+        },
+        {
+          "code": "N14",
+          "name": "Simpang Empat"
+        },
+        {
+          "code": "N15",
+          "name": "Sanglang"
+        }
+      ]
+    }
+  ]
+}

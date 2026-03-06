@@ -1,0 +1,153 @@
+{
+  "name": "Melaka",
+  "parliament": [
+    {
+      "code": "P134",
+      "name": "Masjid Tanah",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Kuala Linggi"
+        },
+        {
+          "code": "N02",
+          "name": "Tanjung Bidara"
+        },
+        {
+          "code": "N03",
+          "name": "Ayer Limau"
+        },
+        {
+          "code": "N04",
+          "name": "Lendu"
+        },
+        {
+          "code": "N05",
+          "name": "Taboh Naning"
+        }
+      ]
+    },
+    {
+      "code": "P135",
+      "name": "Alor Gajah",
+      "dun": [
+        {
+          "code": "N06",
+          "name": "Rembia"
+        },
+        {
+          "code": "N07",
+          "name": "Gadek"
+        },
+        {
+          "code": "N08",
+          "name": "Machap Jaya"
+        },
+        {
+          "code": "N09",
+          "name": "Durian Tunggal"
+        },
+        {
+          "code": "N10",
+          "name": "Asahan"
+        }
+      ]
+    },
+    {
+      "code": "P136",
+      "name": "Tangga Batu",
+      "dun": [
+        {
+          "code": "N11",
+          "name": "Sungai Udang"
+        },
+        {
+          "code": "N12",
+          "name": "Pantai Kundor"
+        },
+        {
+          "code": "N13",
+          "name": "Paya Rumput"
+        },
+        {
+          "code": "N14",
+          "name": "Kelebang"
+        }
+      ]
+    },
+    {
+      "code": "P137",
+      "name": "Hang Tuah Jaya",
+      "dun": [
+        {
+          "code": "N15",
+          "name": "Pengkalan Batu"
+        },
+        {
+          "code": "N16",
+          "name": "Ayer Keroh"
+        },
+        {
+          "code": "N17",
+          "name": "Bukit Katil"
+        },
+        {
+          "code": "N18",
+          "name": "Ayer Molek"
+        }
+      ]
+    },
+    {
+      "code": "P138",
+      "name": "Kota Melaka",
+      "dun": [
+        {
+          "code": "N19",
+          "name": "Kesidang"
+        },
+        {
+          "code": "N20",
+          "name": "Kota Laksamana"
+        },
+        {
+          "code": "N21",
+          "name": "Duyong"
+        },
+        {
+          "code": "N22",
+          "name": "Bandar Hilir"
+        },
+        {
+          "code": "N23",
+          "name": "Telok Mas"
+        }
+      ]
+    },
+    {
+      "code": "P139",
+      "name": "Jasin",
+      "dun": [
+        {
+          "code": "N24",
+          "name": "Bemban"
+        },
+        {
+          "code": "N25",
+          "name": "Rim"
+        },
+        {
+          "code": "N26",
+          "name": "Serkam"
+        },
+        {
+          "code": "N27",
+          "name": "Merlimau"
+        },
+        {
+          "code": "N28",
+          "name": "Sungai Rambai"
+        }
+      ]
+    }
+  ]
+}

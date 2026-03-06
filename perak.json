@@ -1,0 +1,385 @@
+{
+  "name": "Perak",
+  "parliament": [
+    {
+      "code": "P054",
+      "name": "Gerik",
+      "dun": [
+        {
+          "code": "N01",
+          "name": "Pengkalan Hulu"
+        },
+        {
+          "code": "N02",
+          "name": "Temengor"
+        }
+      ]
+    },
+    {
+      "code": "P055",
+      "name": "Lenggong",
+      "dun": [
+        {
+          "code": "N03",
+          "name": "Kenering"
+        },
+        {
+          "code": "N04",
+          "name": "Kota Tampan"
+        }
+      ]
+    },
+    {
+      "code": "P056",
+      "name": "Larut",
+      "dun": [
+        {
+          "code": "N05",
+          "name": "Selama"
+        },
+        {
+          "code": "N06",
+          "name": "Kubu Gajah"
+        },
+        {
+          "code": "N07",
+          "name": "Batu Kurau"
+        }
+      ]
+    },
+    {
+      "code": "P057",
+      "name": "Parit Buntar",
+      "dun": [
+        {
+          "code": "N08",
+          "name": "Titi Serong"
+        },
+        {
+          "code": "N09",
+          "name": "Kuala Kurau"
+        }
+      ]
+    },
+    {
+      "code": "P058",
+      "name": "Bagan Serai",
+      "dun": [
+        {
+          "code": "N10",
+          "name": "Alor Pongsu"
+        },
+        {
+          "code": "N11",
+          "name": "Gunong Semanggol"
+        },
+        {
+          "code": "N12",
+          "name": "Selinsing"
+        }
+      ]
+    },
+    {
+      "code": "P059",
+      "name": "Bukit Gantang",
+      "dun": [
+        {
+          "code": "N13",
+          "name": "Kuala Sepetang"
+        },
+        {
+          "code": "N14",
+          "name": "Changkat Jering"
+        },
+        {
+          "code": "N15",
+          "name": "Trong"
+        }
+      ]
+    },
+    {
+      "code": "P060",
+      "name": "Taiping",
+      "dun": [
+        {
+          "code": "N16",
+          "name": "Kamunting"
+        },
+        {
+          "code": "N17",
+          "name": "Pokok Assam"
+        },
+        {
+          "code": "N18",
+          "name": "Aulong"
+        }
+      ]
+    },
+    {
+      "code": "P061",
+      "name": "Padang Rengas",
+      "dun": [
+        {
+          "code": "N19",
+          "name": "Chenderoh"
+        },
+        {
+          "code": "N20",
+          "name": "Lubok Merbau"
+        }
+      ]
+    },
+    {
+      "code": "P062",
+      "name": "Sungai Siput",
+      "dun": [
+        {
+          "code": "N21",
+          "name": "Lintang"
+        },
+        {
+          "code": "N22",
+          "name": "Jalong"
+        }
+      ]
+    },
+    {
+      "code": "P063",
+      "name": "Tambun",
+      "dun": [
+        {
+          "code": "N23",
+          "name": "Manjoi"
+        },
+        {
+          "code": "N24",
+          "name": "Hulu Kinta"
+        }
+      ]
+    },
+    {
+      "code": "P064",
+      "name": "Ipoh Timor",
+      "dun": [
+        {
+          "code": "N25",
+          "name": "Canning"
+        },
+        {
+          "code": "N26",
+          "name": "Tebing Tinggi"
+        },
+        {
+          "code": "N27",
+          "name": "Pasir Pinji"
+        }
+      ]
+    },
+    {
+      "code": "P065",
+      "name": "Ipoh Barat",
+      "dun": [
+        {
+          "code": "N28",
+          "name": "Bercham"
+        },
+        {
+          "code": "N29",
+          "name": "Kepayang"
+        },
+        {
+          "code": "N30",
+          "name": "Buntong"
+        }
+      ]
+    },
+    {
+      "code": "P066",
+      "name": "Batu Gajah",
+      "dun": [
+        {
+          "code": "N31",
+          "name": "Jelapang"
+        },
+        {
+          "code": "N32",
+          "name": "Menglembu"
+        },
+        {
+          "code": "N33",
+          "name": "Tronoh"
+        }
+      ]
+    },
+    {
+      "code": "P067",
+      "name": "Kuala Kangsar",
+      "dun": [
+        {
+          "code": "N34",
+          "name": "Bukit Chandan"
+        },
+        {
+          "code": "N35",
+          "name": "Manong"
+        }
+      ]
+    },
+    {
+      "code": "P068",
+      "name": "Beruas",
+      "dun": [
+        {
+          "code": "N36",
+          "name": "Pengkalan Baharu"
+        },
+        {
+          "code": "N37",
+          "name": "Pantai Remis"
+        },
+        {
+          "code": "N38",
+          "name": "Astaka"
+        }
+      ]
+    },
+    {
+      "code": "P069",
+      "name": "Parit",
+      "dun": [
+        {
+          "code": "N39",
+          "name": "Belanja"
+        },
+        {
+          "code": "N40",
+          "name": "Bota"
+        }
+      ]
+    },
+    {
+      "code": "P070",
+      "name": "Kampar",
+      "dun": [
+        {
+          "code": "N41",
+          "name": "Malim Nawar"
+        },
+        {
+          "code": "N42",
+          "name": "Keranji"
+        },
+        {
+          "code": "N43",
+          "name": "Tualang Sekah"
+        }
+      ]
+    },
+    {
+      "code": "P071",
+      "name": "Gopeng",
+      "dun": [
+        {
+          "code": "N44",
+          "name": "Sungai Rapat"
+        },
+        {
+          "code": "N45",
+          "name": "Simpang Pulai"
+        },
+        {
+          "code": "N46",
+          "name": "Teja"
+        }
+      ]
+    },
+    {
+      "code": "P072",
+      "name": "Tapah",
+      "dun": [
+        {
+          "code": "N47",
+          "name": "Chenderiang"
+        },
+        {
+          "code": "N48",
+          "name": "Ayer Kuning"
+        }
+      ]
+    },
+    {
+      "code": "P073",
+      "name": "Pasir Salak",
+      "dun": [
+        {
+          "code": "N49",
+          "name": "Sungai Manik"
+        },
+        {
+          "code": "N50",
+          "name": "Kampong Gajah"
+        }
+      ]
+    },
+    {
+      "code": "P074",
+      "name": "Lumut",
+      "dun": [
+        {
+          "code": "N51",
+          "name": "Pasir Panjang"
+        },
+        {
+          "code": "N52",
+          "name": "Pangkor"
+        }
+      ]
+    },
+    {
+      "code": "P075",
+      "name": "Bagan Datuk",
+      "dun": [
+        {
+          "code": "N53",
+          "name": "Rungkup"
+        },
+        {
+          "code": "N54",
+          "name": "Hutan Melintang"
+        }
+      ]
+    },
+    {
+      "code": "P076",
+      "name": "Teluk Intan",
+      "dun": [
+        {
+          "code": "N55",
+          "name": "Pasir Bedamar"
+        },
+        {
+          "code": "N56",
+          "name": "Changkat Jong"
+        }
+      ]
+    },
+    {
+      "code": "P077",
+      "name": "Tanjong Malim",
+      "dun": [
+        {
+          "code": "N57",
+          "name": "Sungkai"
+        },
+        {
+          "code": "N58",
+          "name": "Slim"
+        },
+        {
+          "code": "N59",
+          "name": "Behrang"
+        }
+      ]
+    }
+  ]
+}

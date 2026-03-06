@@ -1,0 +1,60 @@
+{
+  "name": "W.P. Kuala Lumpur",
+  "parliament": [
+    {
+      "code": "P114",
+      "name": "Kepong",
+      "dun": []
+    },
+    {
+      "code": "P115",
+      "name": "Batu",
+      "dun": []
+    },
+    {
+      "code": "P116",
+      "name": "Wangsa Maju",
+      "dun": []
+    },
+    {
+      "code": "P117",
+      "name": "Segambut",
+      "dun": []
+    },
+    {
+      "code": "P118",
+      "name": "Setiawangsa",
+      "dun": []
+    },
+    {
+      "code": "P119",
+      "name": "Titiwangsa",
+      "dun": []
+    },
+    {
+      "code": "P120",
+      "name": "Bukit Bintang",
+      "dun": []
+    },
+    {
+      "code": "P121",
+      "name": "Lembah Pantai",
+      "dun": []
+    },
+    {
+      "code": "P122",
+      "name": "Seputeh",
+      "dun": []
+    },
+    {
+      "code": "P123",
+      "name": "Cheras",
+      "dun": []
+    },
+    {
+      "code": "P124",
+      "name": "Bandar Tun Razak",
+      "dun": []
+    }
+  ]
+}
